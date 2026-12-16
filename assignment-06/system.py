@@ -65,13 +65,64 @@ class ProductionLine(CoupledDEVS):
         pool = self.addSubModel(RepairPool(num_repairmen, rest_delay, repair_policy))
         sink = self.addSubModel(Sink(target_num))
 
-        # TODO: couple the shared-oven line.
-        # Generator A feeds queue 1 and generator B feeds queue 2.
-        # The oven pulls from queues 1 and 2. Heated A goes to queue 3 and heated B to queue 4.
-        # Process A pulls from queue 3 into queue 5. Process B pulls from queue 4 into queue 6.
-        # The combiner pulls from queues 5 and 6 and pushes C into queue 7. The sink pulls from queue 7.
-        # Each station asks the repair pool for a repairman and sends that repairman back;
-        # the pool's assignment returns to the station's in_repair port.
+        # Generators only push parts and never request
+        self.connectPorts(generator_a.out_part, queue_1.in_part)
+        self.connectPorts(generator_b.out_part, queue_2.in_part)
+
+        # Queues of the shared oven
+        self.connectPorts(queue_1.out_level, oven.in_level_a)  # oven learns how many A's wait
+        self.connectPorts(oven.out_request_a, queue_1.in_request)  # oven asks for an A
+        self.connectPorts(queue_1.out_part, oven.in_part_a)  # queue 1 hands the A over
+
+        self.connectPorts(queue_2.out_level, oven.in_level_b)
+        self.connectPorts(oven.out_request_b, queue_2.in_request)
+        self.connectPorts(queue_2.out_part, oven.in_part_b)
+
+        # Oven pushes heated parts downstream to queues 3 and 4
+        self.connectPorts(oven.out_part_a, queue_3.in_part)  # heated A -> queue 3
+        self.connectPorts(oven.out_part_b, queue_4.in_part)
+
+        # Queues of processes
+        self.connectPorts(queue_3.out_level, process_a.in_level)
+        self.connectPorts(process_a.out_request, queue_3.in_request)
+        self.connectPorts(queue_3.out_part, process_a.in_part)
+
+        self.connectPorts(queue_4.out_level, process_b.in_level)
+        self.connectPorts(process_b.out_request, queue_4.in_request)
+        self.connectPorts(queue_4.out_part, process_b.in_part)
+
+        # Machines push finished parts downstream
+        self.connectPorts(process_a.out_part, queue_5.in_part)
+        self.connectPorts(process_b.out_part, queue_6.in_part)
+
+        # Queues of the combiner
+        self.connectPorts(queue_5.out_level, combiner.in_level_a)
+        self.connectPorts(combiner.out_request_a, queue_5.in_request)
+        self.connectPorts(queue_5.out_part, combiner.in_part_a)
+
+        self.connectPorts(queue_6.out_level, combiner.in_level_b)
+        self.connectPorts(combiner.out_request_b, queue_6.in_request)
+        self.connectPorts(queue_6.out_part, combiner.in_part_b)
+
+        # Combiner -> queue 7 -> sink
+        self.connectPorts(combiner.out_part, queue_7.in_part)
+
+        self.connectPorts(queue_7.out_level, sink.in_level)
+        self.connectPorts(sink.out_request, queue_7.in_request)
+        self.connectPorts(queue_7.out_part, sink.in_part)
+
+        # Every station <-> repair pool
+        # The pool has one request/finished/repair port per station
+        stations = {
+            "oven": oven,
+            "processA": process_a,
+            "processB": process_b,
+            "combiner": combiner,
+        }
+        for machine_id, station in stations.items():
+            self.connectPorts(station.out_repair_request, pool.in_request[machine_id])  # request a repairman
+            self.connectPorts(station.out_repair_release, pool.in_finished[machine_id])  # repair done, take him back
+            self.connectPorts(pool.out_repair[machine_id], station.in_repair)  # here's a repairman
 
         self.generator_a = generator_a
         self.generator_b = generator_b
@@ -103,9 +154,12 @@ class ProductionLine(CoupledDEVS):
         Classic DEVS calls this when more than one component is imminent.
         Return the one that fires now.
 
-        TODO: the repair pool assigns a repairman from the requests it has
-        already received. A request or a release that is imminent at this same
-        instant has to reach the pool first. Do not rely on the component names
-        to produce that order.
+        Fire every other imminent block before the repair pool, so that all
+        repair requests and releases happening at this instant have reached
+        the pool before it assigns a repairman
         """
-        return imm_children[0]
+        for child in imm_children:
+            if child is not self.pool:
+                return child
+
+        return self.pool
