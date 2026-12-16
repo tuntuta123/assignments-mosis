@@ -569,20 +569,20 @@ class Oven(AtomicDEVS):
             if self.state.held is not None:
                 self.state.phase = "working"
 
-            breakdown_time = INF
+                breakdown_time = INF
 
-            if self.break_rate > 0:
-                breakdown_time = self.state.rng.expovariate(self.break_rate)
+                if self.break_rate > 0:
+                    breakdown_time = self.state.rng.expovariate(self.break_rate)
 
-            self.state.will_break = breakdown_time < self.proc_time
-            self.state.sigma = min(self.proc_time, breakdown_time)
+                self.state.will_break = breakdown_time < self.proc_time
+                self.state.sigma = min(self.proc_time, breakdown_time)
 
-            if self.in_repair in inputs and self.state.phase == "waiting_for_repair":
-                self.state.phase = "repairing"
-                self.state.sigma = self.repair_time
-            
-            return self.state
-        
+        if self.in_repair in inputs and self.state.phase == "waiting_for_repair":
+            self.state.phase = "repairing"
+            self.state.sigma = self.repair_time
+
+        return self.state
+
     def timeAdvance(self):
         return self.state.sigma
 
