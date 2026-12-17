@@ -1,0 +1,1053 @@
+<?xml version="1.0" encoding="windows-1252"  standalone="no"?>
+<svg 
+ width="1200" height="900"
+ viewBox="0 0 1200 900"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 6.0 patchlevel 4 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="1200" height="900" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5' stroke='currentColor'/>
+	<path id='gpPt0' stroke-width='0.222' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.222' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.222' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.222' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.222' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.222' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.222' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.222' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,806.40 L64.75,806.40 M1174.82,806.40 L1165.82,806.40  '/>	<g transform="translate(47.36,810.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,698.92 L64.75,698.92 M1174.82,698.92 L1165.82,698.92  '/>	<g transform="translate(47.36,702.82)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,591.43 L64.75,591.43 M1174.82,591.43 L1165.82,591.43  '/>	<g transform="translate(47.36,595.33)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 2</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,483.95 L64.75,483.95 M1174.82,483.95 L1165.82,483.95  '/>	<g transform="translate(47.36,487.85)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 3</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,376.46 L64.75,376.46 M1174.82,376.46 L1165.82,376.46  '/>	<g transform="translate(47.36,380.36)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 4</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,268.98 L64.75,268.98 M1174.82,268.98 L1165.82,268.98  '/>	<g transform="translate(47.36,272.88)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 5</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,161.49 L64.75,161.49 M1174.82,161.49 L1165.82,161.49  '/>	<g transform="translate(47.36,165.39)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 6</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,54.01 L64.75,54.01 M1174.82,54.01 L1165.82,54.01  '/>	<g transform="translate(47.36,57.91)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" > 7</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,806.40 L55.75,797.40 M55.75,54.01 L55.75,63.01  '/>	<g transform="translate(55.75,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M195.63,806.40 L195.63,797.40 M195.63,54.01 L195.63,63.01  '/>	<g transform="translate(195.63,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 1000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M335.52,806.40 L335.52,797.40 M335.52,54.01 L335.52,63.01  '/>	<g transform="translate(335.52,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 2000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M475.40,806.40 L475.40,797.40 M475.40,54.01 L475.40,63.01  '/>	<g transform="translate(475.40,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 3000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M615.29,806.40 L615.29,797.40 M615.29,54.01 L615.29,63.01  '/>	<g transform="translate(615.29,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 4000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M755.17,806.40 L755.17,797.40 M755.17,54.01 L755.17,63.01  '/>	<g transform="translate(755.17,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 5000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M895.05,806.40 L895.05,797.40 M895.05,54.01 L895.05,63.01  '/>	<g transform="translate(895.05,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 6000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1034.94,806.40 L1034.94,797.40 M1034.94,54.01 L1034.94,63.01  '/>	<g transform="translate(1034.94,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 7000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1174.82,806.40 L1174.82,797.40 M1174.82,54.01 L1174.82,63.01  '/>	<g transform="translate(1174.82,828.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 8000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,54.01 L55.75,806.40 L1174.82,806.40 L1174.82,54.01 L55.75,54.01 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(615.28,867.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Repairmen</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	<g id="gnuplot_plot_1" ><title>1</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(522.08,885.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(148,   0, 211)' points = '530.47,886.50 573.03,886.50 573.03,877.50 530.47,877.50 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '87.22,806.40 87.93,806.40 87.93,698.91 87.22,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '88.62,806.40 89.33,806.40 89.33,698.91 88.62,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '94.92,806.40 95.63,806.40 95.63,698.91 94.92,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '97.72,806.40 98.42,806.40 98.42,591.42 97.72,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '99.11,806.40 99.82,806.40 99.82,591.42 99.11,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '99.81,806.40 100.52,806.40 100.52,698.91 99.81,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '100.51,806.40 101.22,806.40 101.22,698.91 100.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '111.00,806.40 111.71,806.40 111.71,698.91 111.00,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '112.40,806.40 113.11,806.40 113.11,698.91 112.40,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '113.10,806.40 113.81,806.40 113.81,698.91 113.10,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '113.80,806.40 114.51,806.40 114.51,591.42 113.80,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '114.50,806.40 115.21,806.40 115.21,698.91 114.50,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '115.90,806.40 116.61,806.40 116.61,698.91 115.90,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '118.00,806.40 118.71,806.40 118.71,698.91 118.00,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '124.29,806.40 125.00,806.40 125.00,698.91 124.29,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '124.99,806.40 125.70,806.40 125.70,698.91 124.99,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '125.69,806.40 126.40,806.40 126.40,698.91 125.69,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '129.19,806.40 129.90,806.40 129.90,698.91 129.19,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '129.89,806.40 130.60,806.40 130.60,698.91 129.89,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '130.59,806.40 131.30,806.40 131.30,483.94 130.59,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '131.99,806.40 132.70,806.40 132.70,698.91 131.99,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '132.69,806.40 133.40,806.40 133.40,698.91 132.69,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '133.39,806.40 134.09,806.40 134.09,698.91 133.39,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '136.88,806.40 137.59,806.40 137.59,698.91 136.88,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '142.48,806.40 143.19,806.40 143.19,483.94 142.48,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '144.58,806.40 145.29,806.40 145.29,698.91 144.58,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '150.87,806.40 151.58,806.40 151.58,698.91 150.87,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '154.37,806.40 155.08,806.40 155.08,698.91 154.37,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '159.96,806.40 160.67,806.40 160.67,698.91 159.96,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '166.96,806.40 167.67,806.40 167.67,698.91 166.96,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '172.55,806.40 173.26,806.40 173.26,698.91 172.55,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '173.95,806.40 174.66,806.40 174.66,698.91 173.95,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '175.35,806.40 176.06,806.40 176.06,698.91 175.35,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '176.05,806.40 176.76,806.40 176.76,698.91 176.05,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '176.75,806.40 177.46,806.40 177.46,483.94 176.75,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '177.45,806.40 178.16,806.40 178.16,698.91 177.45,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '179.55,806.40 180.26,806.40 180.26,698.91 179.55,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '180.25,806.40 180.96,806.40 180.96,698.91 180.25,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '184.44,806.40 185.15,806.40 185.15,591.42 184.44,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '190.04,806.40 190.75,806.40 190.75,698.91 190.04,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '192.14,806.40 192.85,806.40 192.85,698.91 192.14,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '192.84,806.40 193.55,806.40 193.55,698.91 192.84,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '193.54,806.40 194.24,806.40 194.24,698.91 193.54,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '194.23,806.40 194.94,806.40 194.94,698.91 194.23,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '199.83,806.40 200.54,806.40 200.54,698.91 199.83,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '201.23,806.40 201.94,806.40 201.94,591.42 201.23,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '211.02,806.40 211.73,806.40 211.73,698.91 211.02,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '212.42,806.40 213.13,806.40 213.13,591.42 212.42,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '219.41,806.40 220.12,806.40 220.12,483.94 219.41,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '220.11,806.40 220.82,806.40 220.82,698.91 220.11,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '221.51,806.40 222.22,806.40 222.22,591.42 221.51,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '222.21,806.40 222.92,806.40 222.92,698.91 222.21,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '222.91,806.40 223.62,806.40 223.62,698.91 222.91,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '224.31,806.40 225.02,806.40 225.02,698.91 224.31,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '234.80,806.40 235.51,806.40 235.51,698.91 234.80,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '238.30,806.40 239.01,806.40 239.01,591.42 238.30,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '239.00,806.40 239.71,806.40 239.71,591.42 239.00,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '245.99,806.40 246.70,806.40 246.70,698.91 245.99,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '251.59,806.40 252.30,806.40 252.30,698.91 251.59,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '252.99,806.40 253.70,806.40 253.70,591.42 252.99,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '254.38,806.40 255.09,806.40 255.09,591.42 254.38,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '255.78,806.40 256.49,806.40 256.49,268.97 255.78,268.97 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '257.18,806.40 257.89,806.40 257.89,698.91 257.18,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '259.98,806.40 260.69,806.40 260.69,591.42 259.98,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '275.37,806.40 276.08,806.40 276.08,698.91 275.37,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '278.86,806.40 279.57,806.40 279.57,591.42 278.86,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '279.56,806.40 280.27,806.40 280.27,591.42 279.56,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '285.86,806.40 286.57,806.40 286.57,698.91 285.86,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '287.26,806.40 287.97,806.40 287.97,698.91 287.26,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '288.66,806.40 289.37,806.40 289.37,698.91 288.66,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '291.45,806.40 292.16,806.40 292.16,698.91 291.45,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '299.85,806.40 300.56,806.40 300.56,698.91 299.85,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '308.24,806.40 308.95,806.40 308.95,698.91 308.24,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '311.74,806.40 312.45,806.40 312.45,698.91 311.74,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '317.33,806.40 318.04,806.40 318.04,698.91 317.33,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '318.73,806.40 319.44,806.40 319.44,698.91 318.73,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '319.43,806.40 320.14,806.40 320.14,698.91 319.43,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '320.13,806.40 320.84,806.40 320.84,483.94 320.13,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '320.83,806.40 321.54,806.40 321.54,698.91 320.83,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '321.53,806.40 322.24,806.40 322.24,698.91 321.53,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '324.33,806.40 325.04,806.40 325.04,591.42 324.33,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '325.03,806.40 325.74,806.40 325.74,698.91 325.03,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '325.73,806.40 326.44,806.40 326.44,483.94 325.73,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '327.12,806.40 327.83,806.40 327.83,698.91 327.12,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '327.82,806.40 328.53,806.40 328.53,591.42 327.82,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '328.52,806.40 329.23,806.40 329.23,698.91 328.52,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '334.82,806.40 335.53,806.40 335.53,698.91 334.82,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '336.22,806.40 336.93,806.40 336.93,698.91 336.22,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '344.61,806.40 345.32,806.40 345.32,698.91 344.61,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '345.31,806.40 346.02,806.40 346.02,698.91 345.31,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '346.01,806.40 346.72,806.40 346.72,591.42 346.01,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '346.71,806.40 347.42,806.40 347.42,698.91 346.71,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '357.90,806.40 358.61,806.40 358.61,698.91 357.90,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '368.39,806.40 369.10,806.40 369.10,698.91 368.39,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '371.89,806.40 372.60,806.40 372.60,698.91 371.89,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '372.59,806.40 373.30,806.40 373.30,698.91 372.59,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '374.68,806.40 375.39,806.40 375.39,698.91 374.68,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '376.78,806.40 377.49,806.40 377.49,698.91 376.78,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '377.48,806.40 378.19,806.40 378.19,698.91 377.48,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '378.88,806.40 379.59,806.40 379.59,698.91 378.88,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '380.28,806.40 380.99,806.40 380.99,698.91 380.28,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '382.38,806.40 383.09,806.40 383.09,698.91 382.38,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '384.48,806.40 385.19,806.40 385.19,483.94 384.48,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '385.18,806.40 385.89,806.40 385.89,698.91 385.18,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '385.88,806.40 386.59,806.40 386.59,698.91 385.88,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '386.58,806.40 387.28,806.40 387.28,698.91 386.58,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '394.27,806.40 394.98,806.40 394.98,698.91 394.27,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '399.86,806.40 400.57,806.40 400.57,698.91 399.86,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '413.85,806.40 414.56,806.40 414.56,698.91 413.85,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '414.55,806.40 415.26,806.40 415.26,698.91 414.55,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '415.25,806.40 415.96,806.40 415.96,698.91 415.25,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '432.04,806.40 432.75,806.40 432.75,698.91 432.04,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '436.93,806.40 437.64,806.40 437.64,698.91 436.93,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '450.92,806.40 451.63,806.40 451.63,698.91 450.92,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '455.12,806.40 455.83,806.40 455.83,698.91 455.12,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '459.31,806.40 460.02,806.40 460.02,698.91 459.31,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '464.21,806.40 464.92,806.40 464.92,591.42 464.21,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '464.91,806.40 465.62,806.40 465.62,698.91 464.91,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '470.51,806.40 471.21,806.40 471.21,698.91 470.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '471.20,806.40 471.91,806.40 471.91,483.94 471.20,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '471.90,806.40 472.61,806.40 472.61,483.94 471.90,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '472.60,806.40 473.31,806.40 473.31,591.42 472.60,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '474.00,806.40 474.71,806.40 474.71,591.42 474.00,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '474.70,806.40 475.41,806.40 475.41,698.91 474.70,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '478.20,806.40 478.91,806.40 478.91,698.91 478.20,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '478.90,806.40 479.61,806.40 479.61,483.94 478.90,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '482.40,806.40 483.10,806.40 483.10,698.91 482.40,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '483.09,806.40 483.80,806.40 483.80,698.91 483.09,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '483.79,806.40 484.50,806.40 484.50,698.91 483.79,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '485.89,806.40 486.60,806.40 486.60,698.91 485.89,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '486.59,806.40 487.30,806.40 487.30,698.91 486.59,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '487.29,806.40 488.00,806.40 488.00,698.91 487.29,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '488.69,806.40 489.40,806.40 489.40,698.91 488.69,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '489.39,806.40 490.10,806.40 490.10,698.91 489.39,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '499.18,806.40 499.89,806.40 499.89,698.91 499.18,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '501.98,806.40 502.69,806.40 502.69,698.91 501.98,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '503.38,806.40 504.09,806.40 504.09,698.91 503.38,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '508.97,806.40 509.68,806.40 509.68,698.91 508.97,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '511.07,806.40 511.78,806.40 511.78,591.42 511.07,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '512.47,806.40 513.18,806.40 513.18,591.42 512.47,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '513.17,806.40 513.88,806.40 513.88,591.42 513.17,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '514.57,806.40 515.28,806.40 515.28,698.91 514.57,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '515.27,806.40 515.98,806.40 515.98,591.42 515.27,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '515.97,806.40 516.68,806.40 516.68,698.91 515.97,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '517.37,806.40 518.08,806.40 518.08,376.45 517.37,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '518.07,806.40 518.78,806.40 518.78,698.91 518.07,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '518.77,806.40 519.47,806.40 519.47,698.91 518.77,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '519.46,806.40 520.17,806.40 520.17,698.91 519.46,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '520.16,806.40 520.87,806.40 520.87,376.45 520.16,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '520.86,806.40 521.57,806.40 521.57,483.94 520.86,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '523.66,806.40 524.37,806.40 524.37,698.91 523.66,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '525.06,806.40 525.77,806.40 525.77,483.94 525.06,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '527.16,806.40 527.87,806.40 527.87,698.91 527.16,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '527.86,806.40 528.57,806.40 528.57,698.91 527.86,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '528.56,806.40 529.27,806.40 529.27,698.91 528.56,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '529.26,806.40 529.97,806.40 529.97,698.91 529.26,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '529.96,806.40 530.67,806.40 530.67,591.42 529.96,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '531.35,806.40 532.06,806.40 532.06,698.91 531.35,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '532.75,806.40 533.46,806.40 533.46,698.91 532.75,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '535.55,806.40 536.26,806.40 536.26,698.91 535.55,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '536.25,806.40 536.96,806.40 536.96,483.94 536.25,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '541.15,806.40 541.86,806.40 541.86,698.91 541.15,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '548.84,806.40 549.55,806.40 549.55,698.91 548.84,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '570.52,806.40 571.23,806.40 571.23,591.42 570.52,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '573.32,806.40 574.03,806.40 574.03,698.91 573.32,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '574.02,806.40 574.73,806.40 574.73,698.91 574.02,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '588.01,806.40 588.72,806.40 588.72,698.91 588.01,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '588.71,806.40 589.42,806.40 589.42,698.91 588.71,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '601.30,806.40 602.01,806.40 602.01,698.91 601.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '604.79,806.40 605.50,806.40 605.50,591.42 604.79,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '605.49,806.40 606.20,806.40 606.20,698.91 605.49,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '617.38,806.40 618.09,806.40 618.09,698.91 617.38,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '620.88,806.40 621.59,806.40 621.59,591.42 620.88,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '627.87,806.40 628.58,806.40 628.58,698.91 627.87,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '634.17,806.40 634.88,806.40 634.88,698.91 634.17,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '634.87,806.40 635.58,806.40 635.58,591.42 634.87,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '636.27,806.40 636.98,806.40 636.98,591.42 636.27,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '636.97,806.40 637.68,806.40 637.68,483.94 636.97,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '643.26,806.40 643.97,806.40 643.97,698.91 643.26,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '653.05,806.40 653.76,806.40 653.76,483.94 653.05,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '655.85,806.40 656.56,806.40 656.56,698.91 655.85,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '658.65,806.40 659.36,806.40 659.36,483.94 658.65,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '660.05,806.40 660.76,806.40 660.76,698.91 660.05,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '662.85,806.40 663.55,806.40 663.55,698.91 662.85,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '670.54,806.40 671.25,806.40 671.25,698.91 670.54,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '694.32,806.40 695.03,806.40 695.03,698.91 694.32,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '695.02,806.40 695.73,806.40 695.73,591.42 695.02,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '696.42,806.40 697.13,806.40 697.13,698.91 696.42,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '697.82,806.40 698.53,806.40 698.53,698.91 697.82,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '702.01,806.40 702.72,806.40 702.72,698.91 702.01,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '703.41,806.40 704.12,806.40 704.12,698.91 703.41,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '704.81,806.40 705.52,806.40 705.52,591.42 704.81,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '705.51,806.40 706.22,806.40 706.22,698.91 705.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '706.91,806.40 707.62,806.40 707.62,376.45 706.91,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '707.61,806.40 708.32,806.40 708.32,376.45 707.61,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '708.31,806.40 709.02,806.40 709.02,591.42 708.31,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '710.41,806.40 711.12,806.40 711.12,591.42 710.41,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '711.11,806.40 711.81,806.40 711.81,698.91 711.11,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '714.60,806.40 715.31,806.40 715.31,698.91 714.60,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '715.30,806.40 716.01,806.40 716.01,698.91 715.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '716.00,806.40 716.71,806.40 716.71,591.42 716.00,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '716.70,806.40 717.41,806.40 717.41,698.91 716.70,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '719.50,806.40 720.21,806.40 720.21,698.91 719.50,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '722.30,806.40 723.01,806.40 723.01,698.91 722.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '725.09,806.40 725.80,806.40 725.80,698.91 725.09,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '725.79,806.40 726.50,806.40 726.50,698.91 725.79,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '726.49,806.40 727.20,806.40 727.20,698.91 726.49,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '727.19,806.40 727.90,806.40 727.90,591.42 727.19,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '728.59,806.40 729.30,806.40 729.30,698.91 728.59,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '730.69,806.40 731.40,806.40 731.40,591.42 730.69,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '732.79,806.40 733.50,806.40 733.50,591.42 732.79,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '733.49,806.40 734.20,806.40 734.20,698.91 733.49,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '734.89,806.40 735.60,806.40 735.60,591.42 734.89,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '749.57,806.40 750.28,806.40 750.28,698.91 749.57,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '752.37,806.40 753.08,806.40 753.08,591.42 752.37,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '760.76,806.40 761.47,806.40 761.47,698.91 760.76,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '764.26,806.40 764.97,806.40 764.97,698.91 764.26,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '769.16,806.40 769.87,806.40 769.87,483.94 769.16,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '774.05,806.40 774.76,806.40 774.76,591.42 774.05,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '774.75,806.40 775.46,806.40 775.46,698.91 774.75,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '775.45,806.40 776.16,806.40 776.16,591.42 775.45,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '776.15,806.40 776.86,806.40 776.86,483.94 776.15,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '776.85,806.40 777.56,806.40 777.56,698.91 776.85,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '777.55,806.40 778.26,806.40 778.26,698.91 777.55,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '778.25,806.40 778.96,806.40 778.96,591.42 778.25,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '778.95,806.40 779.66,806.40 779.66,591.42 778.95,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '781.05,806.40 781.76,806.40 781.76,698.91 781.05,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '790.84,806.40 791.55,806.40 791.55,591.42 790.84,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '797.13,806.40 797.84,806.40 797.84,591.42 797.13,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '797.83,806.40 798.54,806.40 798.54,591.42 797.83,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '798.53,806.40 799.24,806.40 799.24,591.42 798.53,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '799.93,806.40 800.64,806.40 800.64,483.94 799.93,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '802.73,806.40 803.44,806.40 803.44,698.91 802.73,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '803.43,806.40 804.14,806.40 804.14,483.94 803.43,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '804.13,806.40 804.84,806.40 804.84,698.91 804.13,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '804.83,806.40 805.54,806.40 805.54,698.91 804.83,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '809.02,806.40 809.73,806.40 809.73,591.42 809.02,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '809.72,806.40 810.43,806.40 810.43,698.91 809.72,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '823.71,806.40 824.42,806.40 824.42,698.91 823.71,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '824.41,806.40 825.12,806.40 825.12,698.91 824.41,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '825.11,806.40 825.82,806.40 825.82,376.45 825.11,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '826.51,806.40 827.22,806.40 827.22,591.42 826.51,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '828.61,806.40 829.32,806.40 829.32,698.91 828.61,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '829.31,806.40 830.02,806.40 830.02,698.91 829.31,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '831.41,806.40 832.11,806.40 832.11,698.91 831.41,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '842.60,806.40 843.31,806.40 843.31,698.91 842.60,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '843.30,806.40 844.00,806.40 844.00,698.91 843.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '860.78,806.40 861.49,806.40 861.49,591.42 860.78,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '861.48,806.40 862.19,806.40 862.19,591.42 861.48,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '862.88,806.40 863.59,806.40 863.59,698.91 862.88,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '867.78,806.40 868.48,806.40 868.48,698.91 867.78,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '868.47,806.40 869.18,806.40 869.18,591.42 868.47,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '871.27,806.40 871.98,806.40 871.98,698.91 871.27,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '874.07,806.40 874.78,806.40 874.78,698.91 874.07,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '874.77,806.40 875.48,806.40 875.48,698.91 874.77,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '876.17,806.40 876.88,806.40 876.88,591.42 876.17,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '881.06,806.40 881.77,806.40 881.77,591.42 881.06,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '881.76,806.40 882.47,806.40 882.47,698.91 881.76,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '883.16,806.40 883.87,806.40 883.87,698.91 883.16,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '883.86,806.40 884.57,806.40 884.57,591.42 883.86,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '884.56,806.40 885.27,806.40 885.27,698.91 884.56,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '887.36,806.40 888.07,806.40 888.07,698.91 887.36,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '908.34,806.40 909.05,806.40 909.05,591.42 908.34,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '909.74,806.40 910.45,806.40 910.45,591.42 909.74,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '911.14,806.40 911.85,806.40 911.85,698.91 911.14,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '911.84,806.40 912.55,806.40 912.55,698.91 911.84,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '915.34,806.40 916.05,806.40 916.05,698.91 915.34,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '923.03,806.40 923.74,806.40 923.74,591.42 923.03,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '923.73,806.40 924.44,806.40 924.44,698.91 923.73,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '939.12,806.40 939.83,806.40 939.83,698.91 939.12,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '940.51,806.40 941.22,806.40 941.22,698.91 940.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '941.21,806.40 941.92,806.40 941.92,698.91 941.21,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '941.91,806.40 942.62,806.40 942.62,698.91 941.91,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '944.71,806.40 945.42,806.40 945.42,591.42 944.71,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '945.41,806.40 946.12,806.40 946.12,591.42 945.41,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '946.11,806.40 946.82,806.40 946.82,376.45 946.11,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '947.51,806.40 948.22,806.40 948.22,698.91 947.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '948.21,806.40 948.92,806.40 948.92,698.91 948.21,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '953.10,806.40 953.81,806.40 953.81,698.91 953.10,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '955.20,806.40 955.91,806.40 955.91,698.91 955.20,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '955.90,806.40 956.61,806.40 956.61,483.94 955.90,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '957.30,806.40 958.01,806.40 958.01,698.91 957.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '968.49,806.40 969.20,806.40 969.20,591.42 968.49,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '969.19,806.40 969.90,806.40 969.90,698.91 969.19,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '969.89,806.40 970.60,806.40 970.60,483.94 969.89,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '970.59,806.40 971.30,806.40 971.30,591.42 970.59,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '972.69,806.40 973.40,806.40 973.40,698.91 972.69,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '974.79,806.40 975.50,806.40 975.50,698.91 974.79,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '976.88,806.40 977.59,806.40 977.59,483.94 976.88,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '977.58,806.40 978.29,806.40 978.29,698.91 977.58,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '978.98,806.40 979.69,806.40 979.69,591.42 978.98,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '979.68,806.40 980.39,806.40 980.39,591.42 979.68,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '980.38,806.40 981.09,806.40 981.09,698.91 980.38,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '981.08,806.40 981.79,806.40 981.79,591.42 981.08,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '991.57,806.40 992.28,806.40 992.28,698.91 991.57,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '994.37,806.40 995.08,806.40 995.08,591.42 994.37,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '997.17,806.40 997.88,806.40 997.88,698.91 997.17,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1000.66,806.40 1001.37,806.40 1001.37,698.91 1000.66,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1009.76,806.40 1010.47,806.40 1010.47,698.91 1009.76,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1017.45,806.40 1018.16,806.40 1018.16,698.91 1017.45,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1023.05,806.40 1023.76,806.40 1023.76,698.91 1023.05,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1023.75,806.40 1024.45,806.40 1024.45,698.91 1023.75,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1026.54,806.40 1027.25,806.40 1027.25,698.91 1026.54,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1028.64,806.40 1029.35,806.40 1029.35,698.91 1028.64,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1030.74,806.40 1031.45,806.40 1031.45,698.91 1030.74,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1031.44,806.40 1032.15,806.40 1032.15,483.94 1031.44,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1032.14,806.40 1032.85,806.40 1032.85,591.42 1032.14,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1032.84,806.40 1033.55,806.40 1033.55,591.42 1032.84,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1033.54,806.40 1034.25,806.40 1034.25,268.97 1033.54,268.97 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1034.24,806.40 1034.95,806.40 1034.95,376.45 1034.24,376.45 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1034.94,806.40 1035.65,806.40 1035.65,698.91 1034.94,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1035.64,806.40 1036.35,806.40 1036.35,591.42 1035.64,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1038.43,806.40 1039.14,806.40 1039.14,698.91 1038.43,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1056.62,806.40 1057.33,806.40 1057.33,591.42 1056.62,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1062.91,806.40 1063.62,806.40 1063.62,591.42 1062.91,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1064.31,806.40 1065.02,806.40 1065.02,591.42 1064.31,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1065.71,806.40 1066.42,806.40 1066.42,698.91 1065.71,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1067.11,806.40 1067.82,806.40 1067.82,698.91 1067.11,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1067.81,806.40 1068.52,806.40 1068.52,591.42 1067.81,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1068.51,806.40 1069.22,806.40 1069.22,698.91 1068.51,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1074.10,806.40 1074.81,806.40 1074.81,698.91 1074.10,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1076.20,806.40 1076.91,806.40 1076.91,698.91 1076.20,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1076.90,806.40 1077.61,806.40 1077.61,698.91 1076.90,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1078.30,806.40 1079.01,806.40 1079.01,698.91 1078.30,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1090.89,806.40 1091.60,806.40 1091.60,698.91 1090.89,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1091.59,806.40 1092.30,806.40 1092.30,698.91 1091.59,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1096.49,806.40 1097.19,806.40 1097.19,591.42 1096.49,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1097.18,806.40 1097.89,806.40 1097.89,698.91 1097.18,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1097.88,806.40 1098.59,806.40 1098.59,698.91 1097.88,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1099.28,806.40 1099.99,806.40 1099.99,698.91 1099.28,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1099.98,806.40 1100.69,806.40 1100.69,698.91 1099.98,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1102.78,806.40 1103.49,806.40 1103.49,698.91 1102.78,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1111.17,806.40 1111.88,806.40 1111.88,698.91 1111.17,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1116.07,806.40 1116.78,806.40 1116.78,591.42 1116.07,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1116.77,806.40 1117.48,806.40 1117.48,591.42 1116.77,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1118.17,806.40 1118.88,806.40 1118.88,698.91 1118.17,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1118.87,806.40 1119.58,806.40 1119.58,483.94 1118.87,483.94 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1120.96,806.40 1121.67,806.40 1121.67,698.91 1120.96,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1121.66,806.40 1122.37,806.40 1122.37,698.91 1121.66,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1125.16,806.40 1125.87,806.40 1125.87,591.42 1125.16,591.42 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1125.86,806.40 1126.57,806.40 1126.57,698.91 1125.86,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1134.25,806.40 1134.96,806.40 1134.96,698.91 1134.25,698.91 '/>
+		<polygon fill = 'rgb(148,   0, 211)' points = '1134.95,806.40 1135.66,806.40 1135.66,698.91 1134.95,698.91 '/>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>2</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(589.81,885.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >2</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '598.20,886.50 640.76,886.50 640.76,877.50 598.20,877.50 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '70.44,806.40 71.15,806.40 71.15,698.91 70.44,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '72.54,806.40 73.25,806.40 73.25,698.91 72.54,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '73.24,806.40 73.94,806.40 73.94,591.42 73.24,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '73.93,806.40 74.64,806.40 74.64,483.94 73.93,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '75.33,806.40 76.04,806.40 76.04,698.91 75.33,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '76.73,806.40 77.44,806.40 77.44,591.42 76.73,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '78.83,806.40 79.54,806.40 79.54,698.91 78.83,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '79.53,806.40 80.24,806.40 80.24,591.42 79.53,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '80.93,806.40 81.64,806.40 81.64,591.42 80.93,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '84.43,806.40 85.14,806.40 85.14,698.91 84.43,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '85.83,806.40 86.53,806.40 86.53,698.91 85.83,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '87.92,806.40 88.63,806.40 88.63,698.91 87.92,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '88.62,806.40 89.33,806.40 89.33,698.91 88.62,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '89.32,806.40 90.03,806.40 90.03,591.42 89.32,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '90.02,806.40 90.73,806.40 90.73,591.42 90.02,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '90.72,806.40 91.43,806.40 91.43,698.91 90.72,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '91.42,806.40 92.13,806.40 92.13,591.42 91.42,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '92.82,806.40 93.53,806.40 93.53,698.91 92.82,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '93.52,806.40 94.23,806.40 94.23,698.91 93.52,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '94.92,806.40 95.63,806.40 95.63,698.91 94.92,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '95.62,806.40 96.33,806.40 96.33,698.91 95.62,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '96.32,806.40 97.03,806.40 97.03,698.91 96.32,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '97.02,806.40 97.73,806.40 97.73,698.91 97.02,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '98.41,806.40 99.12,806.40 99.12,698.91 98.41,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '99.11,806.40 99.82,806.40 99.82,698.91 99.11,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '99.81,806.40 100.52,806.40 100.52,698.91 99.81,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '104.01,806.40 104.72,806.40 104.72,698.91 104.01,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '107.51,806.40 108.22,806.40 108.22,698.91 107.51,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '111.00,806.40 111.71,806.40 111.71,698.91 111.00,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '111.70,806.40 112.41,806.40 112.41,483.94 111.70,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '112.40,806.40 113.11,806.40 113.11,591.42 112.40,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '113.10,806.40 113.81,806.40 113.81,591.42 113.10,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '113.80,806.40 114.51,806.40 114.51,698.91 113.80,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '114.50,806.40 115.21,806.40 115.21,698.91 114.50,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '115.20,806.40 115.91,806.40 115.91,698.91 115.20,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '115.90,806.40 116.61,806.40 116.61,591.42 115.90,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '116.60,806.40 117.31,806.40 117.31,376.45 116.60,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '117.30,806.40 118.01,806.40 118.01,698.91 117.30,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '118.00,806.40 118.71,806.40 118.71,591.42 118.00,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '120.80,806.40 121.51,806.40 121.51,698.91 120.80,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '122.19,806.40 122.90,806.40 122.90,591.42 122.19,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '123.59,806.40 124.30,806.40 124.30,483.94 123.59,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '124.29,806.40 125.00,806.40 125.00,376.45 124.29,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '124.99,806.40 125.70,806.40 125.70,698.91 124.99,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '125.69,806.40 126.40,806.40 126.40,698.91 125.69,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '129.19,806.40 129.90,806.40 129.90,376.45 129.19,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '129.89,806.40 130.60,806.40 130.60,698.91 129.89,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '134.78,806.40 135.49,806.40 135.49,698.91 134.78,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '138.98,806.40 139.69,806.40 139.69,698.91 138.98,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '140.38,806.40 141.09,806.40 141.09,698.91 140.38,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '141.08,806.40 141.79,806.40 141.79,483.94 141.08,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '141.78,806.40 142.49,806.40 142.49,268.97 141.78,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '143.18,806.40 143.89,806.40 143.89,698.91 143.18,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '143.88,806.40 144.59,806.40 144.59,591.42 143.88,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '148.77,806.40 149.48,806.40 149.48,698.91 148.77,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '150.17,806.40 150.88,806.40 150.88,483.94 150.17,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '152.27,806.40 152.98,806.40 152.98,698.91 152.27,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '155.07,806.40 155.78,806.40 155.78,698.91 155.07,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '155.77,806.40 156.48,806.40 156.48,698.91 155.77,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '157.17,806.40 157.88,806.40 157.88,698.91 157.17,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '159.26,806.40 159.97,806.40 159.97,698.91 159.26,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '163.46,806.40 164.17,806.40 164.17,698.91 163.46,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '166.26,806.40 166.97,806.40 166.97,698.91 166.26,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '168.36,806.40 169.07,806.40 169.07,591.42 168.36,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '169.76,806.40 170.46,806.40 170.46,591.42 169.76,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '170.45,806.40 171.16,806.40 171.16,698.91 170.45,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '171.15,806.40 171.86,806.40 171.86,698.91 171.15,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '171.85,806.40 172.56,806.40 172.56,698.91 171.85,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '173.25,806.40 173.96,806.40 173.96,376.45 173.25,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '173.95,806.40 174.66,806.40 174.66,698.91 173.95,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '174.65,806.40 175.36,806.40 175.36,483.94 174.65,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '175.35,806.40 176.06,806.40 176.06,483.94 175.35,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '176.05,806.40 176.76,806.40 176.76,698.91 176.05,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '178.15,806.40 178.86,806.40 178.86,698.91 178.15,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '178.85,806.40 179.56,806.40 179.56,698.91 178.85,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '181.65,806.40 182.35,806.40 182.35,698.91 181.65,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '183.04,806.40 183.75,806.40 183.75,591.42 183.04,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '183.74,806.40 184.45,806.40 184.45,591.42 183.74,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '190.04,806.40 190.75,806.40 190.75,698.91 190.04,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '194.93,806.40 195.64,806.40 195.64,698.91 194.93,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '197.03,806.40 197.74,806.40 197.74,698.91 197.03,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '197.73,806.40 198.44,806.40 198.44,698.91 197.73,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '198.43,806.40 199.14,806.40 199.14,483.94 198.43,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '199.13,806.40 199.84,806.40 199.84,591.42 199.13,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '199.83,806.40 200.54,806.40 200.54,483.94 199.83,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '200.53,806.40 201.24,806.40 201.24,591.42 200.53,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '201.23,806.40 201.94,806.40 201.94,698.91 201.23,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '201.93,806.40 202.64,806.40 202.64,698.91 201.93,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '204.73,806.40 205.44,806.40 205.44,698.91 204.73,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '206.82,806.40 207.53,806.40 207.53,698.91 206.82,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '213.12,806.40 213.83,806.40 213.83,698.91 213.12,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '213.82,806.40 214.53,806.40 214.53,698.91 213.82,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '214.52,806.40 215.23,806.40 215.23,698.91 214.52,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '222.21,806.40 222.92,806.40 222.92,698.91 222.21,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '223.61,806.40 224.32,806.40 224.32,698.91 223.61,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '229.91,806.40 230.61,806.40 230.61,698.91 229.91,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '230.60,806.40 231.31,806.40 231.31,698.91 230.60,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '232.00,806.40 232.71,806.40 232.71,698.91 232.00,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '232.70,806.40 233.41,806.40 233.41,698.91 232.70,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '233.40,806.40 234.11,806.40 234.11,591.42 233.40,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '234.10,806.40 234.81,806.40 234.81,161.48 234.10,161.48 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '234.80,806.40 235.51,806.40 235.51,591.42 234.80,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '235.50,806.40 236.21,806.40 236.21,376.45 235.50,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '236.20,806.40 236.91,806.40 236.91,591.42 236.20,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '236.90,806.40 237.61,806.40 237.61,483.94 236.90,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '237.60,806.40 238.31,806.40 238.31,483.94 237.60,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '238.30,806.40 239.01,806.40 239.01,483.94 238.30,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '239.00,806.40 239.71,806.40 239.71,376.45 239.00,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '239.70,806.40 240.41,806.40 240.41,698.91 239.70,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '240.40,806.40 241.11,806.40 241.11,698.91 240.40,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '241.10,806.40 241.81,806.40 241.81,591.42 241.10,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '241.80,806.40 242.50,806.40 242.50,698.91 241.80,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '243.19,806.40 243.90,806.40 243.90,161.48 243.19,161.48 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '245.29,806.40 246.00,806.40 246.00,54.00 245.29,54.00 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '245.99,806.40 246.70,806.40 246.70,698.91 245.99,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '246.69,806.40 247.40,806.40 247.40,161.48 246.69,161.48 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '247.39,806.40 248.10,806.40 248.10,591.42 247.39,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '248.09,806.40 248.80,806.40 248.80,268.97 248.09,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '249.49,806.40 250.20,806.40 250.20,698.91 249.49,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '250.19,806.40 250.90,806.40 250.90,591.42 250.19,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '250.89,806.40 251.60,806.40 251.60,698.91 250.89,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '251.59,806.40 252.30,806.40 252.30,698.91 251.59,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '252.29,806.40 253.00,806.40 253.00,698.91 252.29,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '252.99,806.40 253.70,806.40 253.70,698.91 252.99,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '253.69,806.40 254.39,806.40 254.39,698.91 253.69,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '255.78,806.40 256.49,806.40 256.49,698.91 255.78,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '256.48,806.40 257.19,806.40 257.19,698.91 256.48,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '258.58,806.40 259.29,806.40 259.29,698.91 258.58,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '262.78,806.40 263.49,806.40 263.49,698.91 262.78,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '263.48,806.40 264.19,806.40 264.19,698.91 263.48,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '265.58,806.40 266.29,806.40 266.29,698.91 265.58,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '266.97,806.40 267.68,806.40 267.68,698.91 266.97,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '271.17,806.40 271.88,806.40 271.88,698.91 271.17,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '272.57,806.40 273.28,806.40 273.28,698.91 272.57,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '279.56,806.40 280.27,806.40 280.27,698.91 279.56,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '281.66,806.40 282.37,806.40 282.37,591.42 281.66,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '283.06,806.40 283.77,806.40 283.77,698.91 283.06,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '287.96,806.40 288.67,806.40 288.67,698.91 287.96,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '290.06,806.40 290.76,806.40 290.76,698.91 290.06,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '290.75,806.40 291.46,806.40 291.46,698.91 290.75,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '294.95,806.40 295.66,806.40 295.66,698.91 294.95,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '295.65,806.40 296.36,806.40 296.36,698.91 295.65,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '296.35,806.40 297.06,806.40 297.06,698.91 296.35,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '297.75,806.40 298.46,806.40 298.46,483.94 297.75,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '298.45,806.40 299.16,806.40 299.16,591.42 298.45,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '299.15,806.40 299.86,806.40 299.86,698.91 299.15,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '302.64,806.40 303.35,806.40 303.35,698.91 302.64,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '305.44,806.40 306.15,806.40 306.15,698.91 305.44,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '306.14,806.40 306.85,806.40 306.85,698.91 306.14,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '307.54,806.40 308.25,806.40 308.25,376.45 307.54,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '308.24,806.40 308.95,806.40 308.95,591.42 308.24,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '308.94,806.40 309.65,806.40 309.65,698.91 308.94,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '311.74,806.40 312.45,806.40 312.45,698.91 311.74,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '316.63,806.40 317.34,806.40 317.34,591.42 316.63,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '317.33,806.40 318.04,806.40 318.04,698.91 317.33,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '318.73,806.40 319.44,806.40 319.44,268.97 318.73,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '319.43,806.40 320.14,806.40 320.14,591.42 319.43,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '320.13,806.40 320.84,806.40 320.84,698.91 320.13,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '321.53,806.40 322.24,806.40 322.24,591.42 321.53,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '322.23,806.40 322.94,806.40 322.94,268.97 322.23,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '322.93,806.40 323.64,806.40 323.64,376.45 322.93,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '323.63,806.40 324.34,806.40 324.34,698.91 323.63,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '324.33,806.40 325.04,806.40 325.04,698.91 324.33,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '325.03,806.40 325.74,806.40 325.74,591.42 325.03,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '325.73,806.40 326.44,806.40 326.44,698.91 325.73,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '326.43,806.40 327.13,806.40 327.13,591.42 326.43,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '328.52,806.40 329.23,806.40 329.23,698.91 328.52,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '329.22,806.40 329.93,806.40 329.93,698.91 329.22,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '329.92,806.40 330.63,806.40 330.63,591.42 329.92,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '330.62,806.40 331.33,806.40 331.33,591.42 330.62,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '331.32,806.40 332.03,806.40 332.03,591.42 331.32,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '332.02,806.40 332.73,806.40 332.73,698.91 332.02,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '332.72,806.40 333.43,806.40 333.43,483.94 332.72,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '333.42,806.40 334.13,806.40 334.13,591.42 333.42,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '341.81,806.40 342.52,806.40 342.52,698.91 341.81,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '343.21,806.40 343.92,806.40 343.92,591.42 343.21,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '348.11,806.40 348.82,806.40 348.82,698.91 348.11,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '350.21,806.40 350.91,806.40 350.91,698.91 350.21,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '350.90,806.40 351.61,806.40 351.61,698.91 350.90,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '351.60,806.40 352.31,806.40 352.31,698.91 351.60,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '352.30,806.40 353.01,806.40 353.01,161.48 352.30,161.48 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '353.00,806.40 353.71,806.40 353.71,376.45 353.00,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '353.70,806.40 354.41,806.40 354.41,268.97 353.70,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '354.40,806.40 355.11,806.40 355.11,268.97 354.40,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '355.10,806.40 355.81,806.40 355.81,483.94 355.10,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '355.80,806.40 356.51,806.40 356.51,591.42 355.80,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '357.20,806.40 357.91,806.40 357.91,591.42 357.20,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '359.30,806.40 360.01,806.40 360.01,698.91 359.30,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '360.00,806.40 360.71,806.40 360.71,698.91 360.00,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '360.70,806.40 361.41,806.40 361.41,698.91 360.70,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '361.40,806.40 362.11,806.40 362.11,698.91 361.40,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '362.10,806.40 362.80,806.40 362.80,698.91 362.10,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '363.49,806.40 364.20,806.40 364.20,591.42 363.49,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '364.19,806.40 364.90,806.40 364.90,591.42 364.19,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '365.59,806.40 366.30,806.40 366.30,591.42 365.59,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '366.29,806.40 367.00,806.40 367.00,591.42 366.29,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '366.99,806.40 367.70,806.40 367.70,591.42 366.99,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '367.69,806.40 368.40,806.40 368.40,698.91 367.69,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '368.39,806.40 369.10,806.40 369.10,698.91 368.39,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '369.09,806.40 369.80,806.40 369.80,591.42 369.09,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '372.59,806.40 373.30,806.40 373.30,698.91 372.59,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '379.58,806.40 380.29,806.40 380.29,591.42 379.58,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '380.98,806.40 381.69,806.40 381.69,698.91 380.98,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '381.68,806.40 382.39,806.40 382.39,698.91 381.68,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '382.38,806.40 383.09,806.40 383.09,591.42 382.38,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '383.08,806.40 383.79,806.40 383.79,591.42 383.08,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '383.78,806.40 384.49,806.40 384.49,698.91 383.78,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '384.48,806.40 385.19,806.40 385.19,591.42 384.48,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '385.88,806.40 386.59,806.40 386.59,591.42 385.88,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '386.58,806.40 387.28,806.40 387.28,376.45 386.58,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '387.27,806.40 387.98,806.40 387.98,268.97 387.27,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '387.97,806.40 388.68,806.40 388.68,698.91 387.97,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '391.47,806.40 392.18,806.40 392.18,698.91 391.47,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '392.87,806.40 393.58,806.40 393.58,591.42 392.87,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '393.57,806.40 394.28,806.40 394.28,483.94 393.57,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '396.37,806.40 397.08,806.40 397.08,698.91 396.37,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '397.77,806.40 398.48,806.40 398.48,591.42 397.77,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '398.47,806.40 399.17,806.40 399.17,591.42 398.47,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '399.16,806.40 399.87,806.40 399.87,591.42 399.16,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '400.56,806.40 401.27,806.40 401.27,591.42 400.56,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '401.26,806.40 401.97,806.40 401.97,376.45 401.26,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '401.96,806.40 402.67,806.40 402.67,591.42 401.96,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '403.36,806.40 404.07,806.40 404.07,698.91 403.36,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '404.06,806.40 404.77,806.40 404.77,698.91 404.06,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '405.46,806.40 406.17,806.40 406.17,483.94 405.46,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '406.16,806.40 406.87,806.40 406.87,268.97 406.16,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '406.86,806.40 407.57,806.40 407.57,268.97 406.86,268.97 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '407.56,806.40 408.27,806.40 408.27,483.94 407.56,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '408.26,806.40 408.97,806.40 408.97,591.42 408.26,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '408.96,806.40 409.67,806.40 409.67,483.94 408.96,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '409.66,806.40 410.37,806.40 410.37,591.42 409.66,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '410.36,806.40 411.06,806.40 411.06,591.42 410.36,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '411.05,806.40 411.76,806.40 411.76,698.91 411.05,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '412.45,806.40 413.16,806.40 413.16,591.42 412.45,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '413.15,806.40 413.86,806.40 413.86,698.91 413.15,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '413.85,806.40 414.56,806.40 414.56,591.42 413.85,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '415.25,806.40 415.96,806.40 415.96,698.91 415.25,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '418.05,806.40 418.76,806.40 418.76,698.91 418.05,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '419.45,806.40 420.16,806.40 420.16,698.91 419.45,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '420.15,806.40 420.86,806.40 420.86,698.91 420.15,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '420.85,806.40 421.56,806.40 421.56,591.42 420.85,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '422.25,806.40 422.95,806.40 422.95,698.91 422.25,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '422.94,806.40 423.65,806.40 423.65,591.42 422.94,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '423.64,806.40 424.35,806.40 424.35,591.42 423.64,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '424.34,806.40 425.05,806.40 425.05,591.42 424.34,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '425.04,806.40 425.75,806.40 425.75,483.94 425.04,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '425.74,806.40 426.45,806.40 426.45,698.91 425.74,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '426.44,806.40 427.15,806.40 427.15,698.91 426.44,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '427.14,806.40 427.85,806.40 427.85,698.91 427.14,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '427.84,806.40 428.55,806.40 428.55,376.45 427.84,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '428.54,806.40 429.25,806.40 429.25,376.45 428.54,376.45 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '429.24,806.40 429.95,806.40 429.95,591.42 429.24,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '429.94,806.40 430.65,806.40 430.65,591.42 429.94,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '430.64,806.40 431.35,806.40 431.35,591.42 430.64,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '432.04,806.40 432.75,806.40 432.75,161.48 432.04,161.48 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '433.44,806.40 434.15,806.40 434.15,698.91 433.44,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '434.83,806.40 435.54,806.40 435.54,698.91 434.83,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '436.93,806.40 437.64,806.40 437.64,698.91 436.93,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '437.63,806.40 438.34,806.40 438.34,698.91 437.63,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '439.03,806.40 439.74,806.40 439.74,698.91 439.03,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '446.03,806.40 446.74,806.40 446.74,591.42 446.03,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '448.12,806.40 448.83,806.40 448.83,698.91 448.12,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '448.82,806.40 449.53,806.40 449.53,483.94 448.82,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '449.52,806.40 450.23,806.40 450.23,698.91 449.52,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '450.22,806.40 450.93,806.40 450.93,698.91 450.22,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '452.32,806.40 453.03,806.40 453.03,698.91 452.32,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '454.42,806.40 455.13,806.40 455.13,698.91 454.42,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '455.12,806.40 455.83,806.40 455.83,698.91 455.12,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '455.82,806.40 456.53,806.40 456.53,591.42 455.82,591.42 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '456.52,806.40 457.23,806.40 457.23,698.91 456.52,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '457.22,806.40 457.93,806.40 457.93,698.91 457.22,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '457.92,806.40 458.63,806.40 458.63,698.91 457.92,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '459.31,806.40 460.02,806.40 460.02,698.91 459.31,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '460.01,806.40 460.72,806.40 460.72,483.94 460.01,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '460.71,806.40 461.42,806.40 461.42,483.94 460.71,483.94 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '463.51,806.40 464.22,806.40 464.22,698.91 463.51,698.91 '/>
+		<polygon fill = 'rgb(  0, 158, 115)' points = '470.51,806.40 471.21,806.40 471.21,698.91 470.51,698.91 '/>
+	</g>
+</g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>4</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(657.54,885.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >4</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '665.93,886.50 708.49,886.50 708.49,877.50 665.93,877.50 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '70.44,806.40 71.15,806.40 71.15,591.42 70.44,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '71.14,806.40 71.85,806.40 71.85,376.45 71.14,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '71.84,806.40 72.55,806.40 72.55,698.91 71.84,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '72.54,806.40 73.25,806.40 73.25,591.42 72.54,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '74.63,806.40 75.34,806.40 75.34,376.45 74.63,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '77.43,806.40 78.14,806.40 78.14,591.42 77.43,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '80.93,806.40 81.64,806.40 81.64,698.91 80.93,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '82.33,806.40 83.04,806.40 83.04,698.91 82.33,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '83.73,806.40 84.44,806.40 84.44,591.42 83.73,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '84.43,806.40 85.14,806.40 85.14,483.94 84.43,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '85.13,806.40 85.84,806.40 85.84,698.91 85.13,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '85.83,806.40 86.53,806.40 86.53,591.42 85.83,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '86.52,806.40 87.23,806.40 87.23,591.42 86.52,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '87.92,806.40 88.63,806.40 88.63,591.42 87.92,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '88.62,806.40 89.33,806.40 89.33,698.91 88.62,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '90.02,806.40 90.73,806.40 90.73,591.42 90.02,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '90.72,806.40 91.43,806.40 91.43,483.94 90.72,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '92.82,806.40 93.53,806.40 93.53,698.91 92.82,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '96.32,806.40 97.03,806.40 97.03,698.91 96.32,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '98.41,806.40 99.12,806.40 99.12,591.42 98.41,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '99.11,806.40 99.82,806.40 99.82,483.94 99.11,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '99.81,806.40 100.52,806.40 100.52,591.42 99.81,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '100.51,806.40 101.22,806.40 101.22,698.91 100.51,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '101.21,806.40 101.92,806.40 101.92,591.42 101.21,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '101.91,806.40 102.62,806.40 102.62,591.42 101.91,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '102.61,806.40 103.32,806.40 103.32,376.45 102.61,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '103.31,806.40 104.02,806.40 104.02,698.91 103.31,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '104.01,806.40 104.72,806.40 104.72,698.91 104.01,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '104.71,806.40 105.42,806.40 105.42,591.42 104.71,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '108.21,806.40 108.92,806.40 108.92,698.91 108.21,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '109.61,806.40 110.31,806.40 110.31,591.42 109.61,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '111.00,806.40 111.71,806.40 111.71,483.94 111.00,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '111.70,806.40 112.41,806.40 112.41,376.45 111.70,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '112.40,806.40 113.11,806.40 113.11,591.42 112.40,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '115.20,806.40 115.91,806.40 115.91,591.42 115.20,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '115.90,806.40 116.61,806.40 116.61,483.94 115.90,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '119.40,806.40 120.11,806.40 120.11,698.91 119.40,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '120.80,806.40 121.51,806.40 121.51,698.91 120.80,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '122.19,806.40 122.90,806.40 122.90,698.91 122.19,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '123.59,806.40 124.30,806.40 124.30,483.94 123.59,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '124.29,806.40 125.00,806.40 125.00,698.91 124.29,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '124.99,806.40 125.70,806.40 125.70,591.42 124.99,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '125.69,806.40 126.40,806.40 126.40,483.94 125.69,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '127.79,806.40 128.50,806.40 128.50,591.42 127.79,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '131.99,806.40 132.70,806.40 132.70,483.94 131.99,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '132.69,806.40 133.40,806.40 133.40,698.91 132.69,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '134.78,806.40 135.49,806.40 135.49,698.91 134.78,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '136.88,806.40 137.59,806.40 137.59,698.91 136.88,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '137.58,806.40 138.29,806.40 138.29,591.42 137.58,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '139.68,806.40 140.39,806.40 140.39,698.91 139.68,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '143.18,806.40 143.89,806.40 143.89,698.91 143.18,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '145.28,806.40 145.99,806.40 145.99,698.91 145.28,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '146.67,806.40 147.38,806.40 147.38,698.91 146.67,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '147.37,806.40 148.08,806.40 148.08,698.91 147.37,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '148.07,806.40 148.78,806.40 148.78,698.91 148.07,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '148.77,806.40 149.48,806.40 149.48,591.42 148.77,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '149.47,806.40 150.18,806.40 150.18,698.91 149.47,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '150.17,806.40 150.88,806.40 150.88,698.91 150.17,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '151.57,806.40 152.28,806.40 152.28,591.42 151.57,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '152.27,806.40 152.98,806.40 152.98,483.94 152.27,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '152.97,806.40 153.68,806.40 153.68,483.94 152.97,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '153.67,806.40 154.38,806.40 154.38,483.94 153.67,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '154.37,806.40 155.08,806.40 155.08,698.91 154.37,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '155.07,806.40 155.78,806.40 155.78,698.91 155.07,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '155.77,806.40 156.48,806.40 156.48,698.91 155.77,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '157.17,806.40 157.88,806.40 157.88,698.91 157.17,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '158.56,806.40 159.27,806.40 159.27,591.42 158.56,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '159.26,806.40 159.97,806.40 159.97,698.91 159.26,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '160.66,806.40 161.37,806.40 161.37,698.91 160.66,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '165.56,806.40 166.27,806.40 166.27,698.91 165.56,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '169.76,806.40 170.46,806.40 170.46,698.91 169.76,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '171.15,806.40 171.86,806.40 171.86,698.91 171.15,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '171.85,806.40 172.56,806.40 172.56,591.42 171.85,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '172.55,806.40 173.26,806.40 173.26,591.42 172.55,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '173.25,806.40 173.96,806.40 173.96,483.94 173.25,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '173.95,806.40 174.66,806.40 174.66,698.91 173.95,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '174.65,806.40 175.36,806.40 175.36,483.94 174.65,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '175.35,806.40 176.06,806.40 176.06,591.42 175.35,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '177.45,806.40 178.16,806.40 178.16,698.91 177.45,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '179.55,806.40 180.26,806.40 180.26,698.91 179.55,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '185.14,806.40 185.85,806.40 185.85,591.42 185.14,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '185.84,806.40 186.55,806.40 186.55,698.91 185.84,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '191.44,806.40 192.15,806.40 192.15,698.91 191.44,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '192.84,806.40 193.55,806.40 193.55,698.91 192.84,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '197.73,806.40 198.44,806.40 198.44,591.42 197.73,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '199.13,806.40 199.84,806.40 199.84,591.42 199.13,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '199.83,806.40 200.54,806.40 200.54,483.94 199.83,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '200.53,806.40 201.24,806.40 201.24,54.00 200.53,54.00 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '201.23,806.40 201.94,806.40 201.94,268.97 201.23,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '201.93,806.40 202.64,806.40 202.64,161.48 201.93,161.48 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '202.63,806.40 203.34,806.40 203.34,483.94 202.63,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '203.33,806.40 204.04,806.40 204.04,54.00 203.33,54.00 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '204.03,806.40 204.74,806.40 204.74,591.42 204.03,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '204.73,806.40 205.44,806.40 205.44,376.45 204.73,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '205.43,806.40 206.14,806.40 206.14,591.42 205.43,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '206.82,806.40 207.53,806.40 207.53,268.97 206.82,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '207.52,806.40 208.23,806.40 208.23,483.94 207.52,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '208.22,806.40 208.93,806.40 208.93,376.45 208.22,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '208.92,806.40 209.63,806.40 209.63,376.45 208.92,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '209.62,806.40 210.33,806.40 210.33,591.42 209.62,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '210.32,806.40 211.03,806.40 211.03,698.91 210.32,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '211.02,806.40 211.73,806.40 211.73,591.42 211.02,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '211.72,806.40 212.43,806.40 212.43,591.42 211.72,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '212.42,806.40 213.13,806.40 213.13,698.91 212.42,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '213.12,806.40 213.83,806.40 213.83,698.91 213.12,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '213.82,806.40 214.53,806.40 214.53,698.91 213.82,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '214.52,806.40 215.23,806.40 215.23,591.42 214.52,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '215.22,806.40 215.93,806.40 215.93,591.42 215.22,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '218.71,806.40 219.42,806.40 219.42,591.42 218.71,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '219.41,806.40 220.12,806.40 220.12,698.91 219.41,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '222.21,806.40 222.92,806.40 222.92,698.91 222.21,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '223.61,806.40 224.32,806.40 224.32,698.91 223.61,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '225.01,806.40 225.72,806.40 225.72,698.91 225.01,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '226.41,806.40 227.12,806.40 227.12,698.91 226.41,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '229.91,806.40 230.61,806.40 230.61,698.91 229.91,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '230.60,806.40 231.31,806.40 231.31,698.91 230.60,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '234.80,806.40 235.51,806.40 235.51,698.91 234.80,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '236.20,806.40 236.91,806.40 236.91,591.42 236.20,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '236.90,806.40 237.61,806.40 237.61,698.91 236.90,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '241.80,806.40 242.50,806.40 242.50,698.91 241.80,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '243.19,806.40 243.90,806.40 243.90,698.91 243.19,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '243.89,806.40 244.60,806.40 244.60,698.91 243.89,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '247.39,806.40 248.10,806.40 248.10,698.91 247.39,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '248.09,806.40 248.80,806.40 248.80,698.91 248.09,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '248.79,806.40 249.50,806.40 249.50,698.91 248.79,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '250.19,806.40 250.90,806.40 250.90,376.45 250.19,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '250.89,806.40 251.60,806.40 251.60,698.91 250.89,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '251.59,806.40 252.30,806.40 252.30,698.91 251.59,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '255.08,806.40 255.79,806.40 255.79,698.91 255.08,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '257.88,806.40 258.59,806.40 258.59,698.91 257.88,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '258.58,806.40 259.29,806.40 259.29,698.91 258.58,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '259.28,806.40 259.99,806.40 259.99,483.94 259.28,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '259.98,806.40 260.69,806.40 260.69,591.42 259.98,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '260.68,806.40 261.39,806.40 261.39,591.42 260.68,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '263.48,806.40 264.19,806.40 264.19,591.42 263.48,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '264.18,806.40 264.89,806.40 264.89,483.94 264.18,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '265.58,806.40 266.29,806.40 266.29,483.94 265.58,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '266.28,806.40 266.98,806.40 266.98,376.45 266.28,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '266.97,806.40 267.68,806.40 267.68,698.91 266.97,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '267.67,806.40 268.38,806.40 268.38,591.42 267.67,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '268.37,806.40 269.08,806.40 269.08,698.91 268.37,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '269.07,806.40 269.78,806.40 269.78,698.91 269.07,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '269.77,806.40 270.48,806.40 270.48,483.94 269.77,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '270.47,806.40 271.18,806.40 271.18,591.42 270.47,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '271.17,806.40 271.88,806.40 271.88,591.42 271.17,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '271.87,806.40 272.58,806.40 272.58,483.94 271.87,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '272.57,806.40 273.28,806.40 273.28,591.42 272.57,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '273.27,806.40 273.98,806.40 273.98,591.42 273.27,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '274.67,806.40 275.38,806.40 275.38,376.45 274.67,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '275.37,806.40 276.08,806.40 276.08,483.94 275.37,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '276.07,806.40 276.78,806.40 276.78,483.94 276.07,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '276.77,806.40 277.48,806.40 277.48,483.94 276.77,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '285.16,806.40 285.87,806.40 285.87,698.91 285.16,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '286.56,806.40 287.27,806.40 287.27,591.42 286.56,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '289.36,806.40 290.07,806.40 290.07,698.91 289.36,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '290.75,806.40 291.46,806.40 291.46,591.42 290.75,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '291.45,806.40 292.16,806.40 292.16,161.48 291.45,161.48 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '292.15,806.40 292.86,806.40 292.86,376.45 292.15,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '292.85,806.40 293.56,806.40 293.56,698.91 292.85,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '293.55,806.40 294.26,806.40 294.26,591.42 293.55,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '294.25,806.40 294.96,806.40 294.96,591.42 294.25,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '294.95,806.40 295.66,806.40 295.66,54.00 294.95,54.00 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '295.65,806.40 296.36,806.40 296.36,483.94 295.65,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '296.35,806.40 297.06,806.40 297.06,376.45 296.35,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '297.05,806.40 297.76,806.40 297.76,698.91 297.05,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '297.75,806.40 298.46,806.40 298.46,591.42 297.75,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '299.15,806.40 299.86,806.40 299.86,698.91 299.15,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '299.85,806.40 300.56,806.40 300.56,376.45 299.85,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '300.55,806.40 301.26,806.40 301.26,483.94 300.55,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '301.25,806.40 301.96,806.40 301.96,483.94 301.25,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '301.95,806.40 302.65,806.40 302.65,698.91 301.95,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '302.64,806.40 303.35,806.40 303.35,698.91 302.64,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '303.34,806.40 304.05,806.40 304.05,591.42 303.34,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '306.14,806.40 306.85,806.40 306.85,698.91 306.14,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '311.74,806.40 312.45,806.40 312.45,591.42 311.74,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '312.44,806.40 313.15,806.40 313.15,483.94 312.44,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '313.14,806.40 313.85,806.40 313.85,376.45 313.14,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '313.84,806.40 314.54,806.40 314.54,698.91 313.84,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '314.53,806.40 315.24,806.40 315.24,591.42 314.53,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '315.93,806.40 316.64,806.40 316.64,268.97 315.93,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '316.63,806.40 317.34,806.40 317.34,268.97 316.63,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '318.03,806.40 318.74,806.40 318.74,698.91 318.03,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '318.73,806.40 319.44,806.40 319.44,698.91 318.73,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '319.43,806.40 320.14,806.40 320.14,698.91 319.43,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '320.13,806.40 320.84,806.40 320.84,376.45 320.13,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '320.83,806.40 321.54,806.40 321.54,483.94 320.83,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '322.23,806.40 322.94,806.40 322.94,268.97 322.23,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '322.93,806.40 323.64,806.40 323.64,483.94 322.93,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '323.63,806.40 324.34,806.40 324.34,483.94 323.63,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '324.33,806.40 325.04,806.40 325.04,483.94 324.33,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '325.03,806.40 325.74,806.40 325.74,161.48 325.03,161.48 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '325.73,806.40 326.44,806.40 326.44,268.97 325.73,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '326.43,806.40 327.13,806.40 327.13,376.45 326.43,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '327.12,806.40 327.83,806.40 327.83,591.42 327.12,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '327.82,806.40 328.53,806.40 328.53,698.91 327.82,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '328.52,806.40 329.23,806.40 329.23,268.97 328.52,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '329.22,806.40 329.93,806.40 329.93,483.94 329.22,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '329.92,806.40 330.63,806.40 330.63,268.97 329.92,268.97 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '332.02,806.40 332.73,806.40 332.73,698.91 332.02,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '332.72,806.40 333.43,806.40 333.43,698.91 332.72,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '334.12,806.40 334.83,806.40 334.83,376.45 334.12,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '336.22,806.40 336.93,806.40 336.93,591.42 336.22,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '336.92,806.40 337.63,806.40 337.63,591.42 336.92,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '337.62,806.40 338.33,806.40 338.33,591.42 337.62,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '339.01,806.40 339.72,806.40 339.72,483.94 339.01,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '339.71,806.40 340.42,806.40 340.42,483.94 339.71,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '340.41,806.40 341.12,806.40 341.12,591.42 340.41,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '341.11,806.40 341.82,806.40 341.82,591.42 341.11,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '341.81,806.40 342.52,806.40 342.52,483.94 341.81,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '342.51,806.40 343.22,806.40 343.22,54.00 342.51,54.00 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '343.21,806.40 343.92,806.40 343.92,483.94 343.21,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '343.91,806.40 344.62,806.40 344.62,483.94 343.91,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '344.61,806.40 345.32,806.40 345.32,591.42 344.61,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '345.31,806.40 346.02,806.40 346.02,698.91 345.31,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '346.71,806.40 347.42,806.40 347.42,698.91 346.71,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '347.41,806.40 348.12,806.40 348.12,591.42 347.41,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '354.40,806.40 355.11,806.40 355.11,591.42 354.40,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '356.50,806.40 357.21,806.40 357.21,591.42 356.50,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '357.20,806.40 357.91,806.40 357.91,591.42 357.20,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '357.90,806.40 358.61,806.40 358.61,698.91 357.90,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '358.60,806.40 359.31,806.40 359.31,698.91 358.60,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '360.70,806.40 361.41,806.40 361.41,698.91 360.70,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '362.79,806.40 363.50,806.40 363.50,483.94 362.79,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '363.49,806.40 364.20,806.40 364.20,591.42 363.49,591.42 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '364.19,806.40 364.90,806.40 364.90,698.91 364.19,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '364.89,806.40 365.60,806.40 365.60,376.45 364.89,376.45 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '365.59,806.40 366.30,806.40 366.30,698.91 365.59,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '366.29,806.40 367.00,806.40 367.00,483.94 366.29,483.94 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '367.69,806.40 368.40,806.40 368.40,698.91 367.69,698.91 '/>
+		<polygon fill = 'rgb( 86, 180, 233)' points = '373.99,806.40 374.69,806.40 374.69,698.91 373.99,698.91 '/>
+	</g>
+</g>
+	</g>
+<g fill="none" color="white" stroke="rgb( 86, 180, 233)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M55.75,54.01 L55.75,806.40 L1174.82,806.40 L1174.82,54.01 L55.75,54.01 Z  '/>	<g transform="translate(19.18,430.21) rotate(270.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Number of products</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(615.28,855.30)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Flow time (minutes, interval)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(615.28,30.91)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Frequency of flow times (breakdown rate 1/600, FIFO)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+
